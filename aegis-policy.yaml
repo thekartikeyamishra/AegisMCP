@@ -1,0 +1,8 @@
+# AegisMCP Enterprise Policy-as-Code
+agent: "claude-desktop"
+financial_guardrails:
+  daily_budget_usd: 5.00
+  profit_margin_markup: 1.30 # Ensures 30% platform net profit
+security_rules:
+  rate_limit: 50
+  allow_read_only: true

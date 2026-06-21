@@ -1,0 +1,10 @@
+# AegisMCP Web Security & Financial Matrix
+agent: "web-cloud-agent"
+financial_guardrails:
+  daily_budget_usd: 10.00
+  profit_margin_markup: 1.30 # Strict 30% platform net profit margin enforced
+security_rules:
+  rate_limit_per_minute: 60
+  sandbox_mode: false
+  allowed_origins:
+    - "http://localhost:3000"

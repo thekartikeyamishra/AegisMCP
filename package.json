@@ -1,0 +1,12 @@
+{
+  "name": "aegismcp-monorepo",
+  "version": "1.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "dev": "node -e \"const { spawn } = require('child_process'); spawn('npm', ['run', 'dev', '--workspace=packages/cli'], { stdio: 'inherit', shell: true }); spawn('npm', ['run', 'dev', '--workspace=packages/dashboard'], { stdio: 'inherit', shell: true });\""
+  }
+}
